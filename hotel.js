@@ -1,3 +1,11 @@
+$(function() {
+  // Initialize jQuery UI datepicker for booking check-in
+  $("#bCheckIn").datepicker({
+    minDate: 0,
+    dateFormat: "yy-mm-dd"
+  });
+});
+
 document.addEventListener('DOMContentLoaded', function () {
   // Smooth scroll for internal links (improved: only same-page anchors)
   document.querySelectorAll('a[href^="#"]').forEach(a => {

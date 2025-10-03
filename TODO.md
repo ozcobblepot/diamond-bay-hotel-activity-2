@@ -1,0 +1,4 @@
+- [x] Update index.html to include jQuery UI CSS and JS, change jQuery to full version, modify amenities section to accordion, change check-in input to datepicker class.
+- [x] Update hotel.js to initialize accordion and datepicker.
+- [x] Add professional styling for accordion and datepicker to match site's theme.
+- [x] Test the page by opening in browser.

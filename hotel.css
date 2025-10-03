@@ -97,7 +97,7 @@ body{
 .card-body p{color:var(--muted)}
 
 /* Rooms section */
-#rooms{color:#0f1724}
+#rooms{color:#f4f6f8}
 .bg-light{background:linear-gradient(180deg,#fbfbfc,#f5f7fa)}
 .img-fluid.rounded{border-radius:12px}
 
@@ -329,4 +329,198 @@ footer a{color:rgba(255,255,255,0.9);text-decoration:none}
   background: #ffd54f;
   box-shadow: 0 6px 18px rgba(212, 160, 23, 0.7);
   color: #071429;
+}
+
+/* jQuery UI Accordion Styles */
+#amenitiesAccordion {
+  border: none;
+  background: transparent;
+  display: flex;
+  gap: 1.5rem;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.ui-accordion-header {
+  background: linear-gradient(180deg, rgba(255,255,255,0.05), rgba(255,255,255,0.02));
+  border: 1px solid rgba(255,255,255,0.1);
+  border-radius: 12px;
+  color: #f4f6f8;
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 700;
+  font-size: 1.2rem;
+  padding: 1rem 1.5rem;
+  margin-bottom: 0;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 12px rgba(2,6,23,0.3);
+  width: 30%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 0.75rem;
+}
+
+.ui-accordion-header:hover {
+  background: linear-gradient(180deg, var(--accent), rgba(212,160,23,0.8));
+  color: #071429;
+  transform: translateY(-4px);
+  box-shadow: 0 8px 24px rgba(212,160,23,0.5);
+  text-shadow: 0 0 5px rgba(0,0,0,0.3);
+}
+
+.ui-accordion-header.ui-state-active {
+  background: linear-gradient(180deg, var(--accent), rgba(212,160,23,0.9));
+  color: #071429;
+  border-color: var(--accent);
+  box-shadow: 0 10px 30px rgba(212,160,23,0.5);
+  text-shadow: 0 0 5px rgba(0,0,0,0.3);
+}
+
+.ui-accordion-content {
+  background: rgba(255,255,255,0.03);
+  border: 1px solid rgba(255,255,255,0.1);
+  border-radius: 12px;
+  padding: 1rem 1.5rem;
+  margin-top: 0.5rem;
+  color: #f4f6f8;
+  font-family: 'Montserrat', sans-serif;
+  line-height: 1.5;
+  box-shadow: 0 4px 12px rgba(2,6,23,0.3);
+  display: none;
+  text-align: left;
+}
+
+.ui-accordion-content img {
+  max-width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 12px;
+  margin-bottom: 1rem;
+  box-shadow: 0 4px 12px rgba(2,6,23,0.3);
+}
+
+.ui-accordion-content p {
+  color: var(--muted);
+  margin-bottom: 0;
+  font-size: 0.95rem;
+  font-weight: 400;
+  letter-spacing: 0.02em;
+}
+
+/* jQuery UI Datepicker Styles */
+.ui-datepicker {
+  background: rgba(255,255,255,0.05);
+  backdrop-filter: blur(14px);
+  border: 1px solid rgba(255,255,255,0.1);
+  border-radius: 8px;
+  color: #f4f6f8;
+  font-family: 'Montserrat', sans-serif;
+  box-shadow: 0 8px 24px rgba(2,6,23,0.5);
+}
+
+.ui-datepicker-header {
+  background: var(--bg-dark);
+  border-bottom: 1px solid rgba(255,255,255,0.1);
+  color: #f4f6f8;
+  font-weight: 600;
+  padding: 0.5rem;
+  text-align: center;
+}
+
+.ui-datepicker-title {
+  color: #f4f6f8;
+}
+
+.ui-datepicker-prev, .ui-datepicker-next {
+  background: transparent;
+  border: none;
+  color: var(--accent);
+  cursor: pointer;
+  font-size: 1.2rem;
+  padding: 0.2rem;
+}
+
+.ui-datepicker-prev:hover, .ui-datepicker-next:hover {
+  background: rgba(255,255,255,0.1);
+  border-radius: 4px;
+}
+
+.ui-datepicker-calendar {
+  background: transparent;
+  border-collapse: collapse;
+  width: 100%;
+}
+
+.ui-datepicker-calendar th {
+  background: rgba(255,255,255,0.05);
+  color: var(--muted);
+  font-weight: 600;
+  padding: 0.5rem;
+  text-align: center;
+}
+
+.ui-datepicker-calendar td {
+  padding: 0.2rem;
+  text-align: center;
+}
+
+.ui-datepicker-calendar a {
+  background: transparent;
+  border: none;
+  color: #f4f6f8;
+  cursor: pointer;
+  display: block;
+  padding: 0.5rem;
+  text-decoration: none;
+  transition: background 0.3s ease;
+}
+
+.ui-datepicker-calendar a:hover {
+  background: rgba(255,255,255,0.1);
+  border-radius: 4px;
+}
+
+.ui-datepicker-today a {
+  background: rgba(212,160,23,0.2);
+  color: var(--accent);
+  font-weight: 600;
+}
+
+.ui-datepicker-current-day a {
+  background: var(--accent);
+  color: #071429;
+  font-weight: 700;
+}
+
+.ui-datepicker-buttonpane {
+  background: rgba(255,255,255,0.05);
+  border-top: 1px solid rgba(255,255,255,0.1);
+  padding: 0.5rem;
+  text-align: center;
+}
+
+.ui-datepicker-buttonpane button {
+  background: var(--accent);
+  border: none;
+  color: #071429;
+  cursor: pointer;
+  font-weight: 600;
+  padding: 0.4rem 1rem;
+  border-radius: 4px;
+  margin: 0 0.2rem;
+  transition: background 0.3s ease;
+}
+
+.ui-datepicker-buttonpane button:hover {
+  background: #b38f0f;
+}
+
+#contact {
+  background-color: #e9f0fb;
+}
+
+#contact h2 {
+  color: #0f1724;
 }

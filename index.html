@@ -14,6 +14,8 @@
 
   <!-- Custom CSS -->
   <link rel="stylesheet" href="hotel.css">
+  <!-- jQuery UI CSS -->
+  <link rel="stylesheet" href="https://code.jquery.com/ui/1.12.1/themes/base/jquery-ui.css">
   <link rel="icon" type="image/png" href="assets/logo.png">
   <meta name="theme-color" content="#071429">
 </head>
@@ -85,37 +87,34 @@
     <div class="container">
       <h2 class="text-center mb-4">Featured Amenities</h2>
       <div class="decor-line"></div>
-      <div class="row g-4">
-        <div class="col-md-4">
-          <div class="card h-100 shadow-sm fade-in-up">
-            <!-- Image 3: Rooftop infinity pool (Image 3: Rooftop Infinity Pool) -->
+      <div class="row">
+        <div class="col-md-4 mb-4">
+          <div class="card">
             <img src="https://tse2.mm.bing.net/th/id/OIP.5tqfYvXODqNoxJXWNw56igHaE8?rs=1&pid=ImgDetMain&o=7&rm=3" class="card-img-top" alt="Rooftop Infinity Pool">
             <div class="card-body">
               <h5 class="card-title">Infinity Pool</h5>
-              <p class="card-text">Unwind in our resort-style swimming pool, complete with a cascading rock waterfall, poolside lounge chairs, and tropical landscaping. Guests can enjoy a refreshing dip, relax under the sun, or sip cocktails in a serene urban oasis surrounded by the city skyline.</p>
+              <p class="card-text">Unwind in our resort-style swimming pool with cascading waterfall and tropical landscaping.</p>
+              <button class="btn btn-warning" data-toggle="modal" data-target="#poolModal">Learn More</button>
             </div>
           </div>
         </div>
-
-        <div class="col-md-4">
-          <div class="card h-100 shadow-sm fade-in-up">
-            <!-- Image 4: Dining and buffet (Image 4: The Bay Dining Room) -->
+        <div class="col-md-4 mb-4">
+          <div class="card">
             <img src="https://b.zmtcdn.com/data/pictures/1/6300091/2db5715968167578dbb44bda516ae19e.jpg" class="card-img-top" alt="The Bay Dining Room">
             <div class="card-body">
               <h5 class="card-title">Elegant Lounge & Lobby</h5>
-              <p class="card-text">Experience comfort and sophistication in our stylish lounge, featuring plush seating, warm lighting, and garden views. Perfect for casual meetings, afternoon tea, or simply unwinding in a cozy yet refined atmosphere..</p>
+              <p class="card-text">Experience comfort and sophistication in our stylish lounge with plush seating and garden views.</p>
+              <button class="btn btn-warning" data-toggle="modal" data-target="#loungeModal">Learn More</button>
             </div>
           </div>
         </div>
-
-        <div class="col-md-4">
-          <div class="card h-100 shadow-sm fade-in-up">
-            <!-- Image 5: Luxury room interior (Image 5: Deluxe Bay Room) -->
+        <div class="col-md-4 mb-4">
+          <div class="card">
             <img src="https://diamond.hotels-manila.com/data/Photos/OriginalPhoto/12778/1277857/1277857726/manila-diamond-hotel-philippines-photo-15.JPEG" class="card-img-top" alt="Deluxe Bay Room">
             <div class="card-body">
               <h5 class="card-title">Comfortable Rooms</h5>
-              <p class="card-text">Premium Guest Rooms
-Stay in style with our spacious guest rooms featuring plush bedding, contemporary interiors, and warm lighting. Each room is equipped with modern amenities, a work desk, and a cozy seating area by large bay windows for a perfect blend of relaxation and functionality.</p>
+              <p class="card-text">Stay in style with spacious guest rooms featuring plush bedding and modern amenities.</p>
+              <button class="btn btn-warning" data-toggle="modal" data-target="#roomsModal">Learn More</button>
             </div>
           </div>
         </div>
@@ -124,7 +123,7 @@ Stay in style with our spacious guest rooms featuring plush bedding, contemporar
   </section>
 
   <!-- ROOMS / TWO-COLUMN EXAMPLE -->
-  <section id="rooms" class="py-5 bg-light">
+  <section id="rooms" class="py-5">
     <div class="container">
       <div class="row align-items-center">
         <div class="col-md-6">
@@ -146,7 +145,7 @@ Stay in style with our spacious guest rooms featuring plush bedding, contemporar
   </section>
 
   <!-- CONTACT / FORM -->
-  <section id="contact" class="py-5">
+  <section id="contact" class="py-5 bg-light">
     <div class="container">
       <h2 class="text-center mb-4">Contact & Reservation</h2>
       <div class="decor-line"></div>
@@ -222,7 +221,7 @@ Stay in style with our spacious guest rooms featuring plush bedding, contemporar
             </div>
             <div class="mb-3">
               <label class="form-label">Check-in</label>
-              <input type="date" id="bCheckIn" class="form-control" required>
+              <input type="text" id="bCheckIn" class="form-control datepicker" required>
             </div>
             <div class="mb-3">
               <label class="form-label">Nights</label>
@@ -239,8 +238,66 @@ Stay in style with our spacious guest rooms featuring plush bedding, contemporar
     </div>
   </div>
 
+  <!-- POOL MODAL -->
+  <div class="modal fade" id="poolModal" tabindex="-1">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title">Infinity Pool</h5>
+          <button type="button" class="close" data-dismiss="modal" aria-label="Close"><span aria-hidden="true">&times;</span></button>
+        </div>
+        <div class="modal-body">
+          <img src="https://tse2.mm.bing.net/th/id/OIP.5tqfYvXODqNoxJXWNw56igHaE8?rs=1&pid=ImgDetMain&o=7&rm=3" class="img-fluid mb-3" alt="Rooftop Infinity Pool">
+          <p>Unwind in our resort-style swimming pool, complete with a cascading rock waterfall, poolside lounge chairs, and tropical landscaping. Guests can enjoy a refreshing dip, relax under the sun, or sip cocktails in a serene urban oasis surrounded by the city skyline.</p>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-secondary" data-dismiss="modal">Close</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- LOUNGE MODAL -->
+  <div class="modal fade" id="loungeModal" tabindex="-1">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title">Elegant Lounge & Lobby</h5>
+          <button type="button" class="close" data-dismiss="modal" aria-label="Close"><span aria-hidden="true">&times;</span></button>
+        </div>
+        <div class="modal-body">
+          <img src="https://b.zmtcdn.com/data/pictures/1/6300091/2db5715968167578dbb44bda516ae19e.jpg" class="img-fluid mb-3" alt="The Bay Dining Room">
+          <p>Experience comfort and sophistication in our stylish lounge, featuring plush seating, warm lighting, and garden views. Perfect for casual meetings, afternoon tea, or simply unwinding in a cozy yet refined atmosphere.</p>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-secondary" data-dismiss="modal">Close</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ROOMS MODAL -->
+  <div class="modal fade" id="roomsModal" tabindex="-1">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title">Comfortable Rooms</h5>
+          <button type="button" class="close" data-dismiss="modal" aria-label="Close"><span aria-hidden="true">&times;</span></button>
+        </div>
+        <div class="modal-body">
+          <img src="https://diamond.hotels-manila.com/data/Photos/OriginalPhoto/12778/1277857/1277857726/manila-diamond-hotel-philippines-photo-15.JPEG" class="img-fluid mb-3" alt="Deluxe Bay Room">
+          <p>Premium Guest Rooms Stay in style with our spacious guest rooms featuring plush bedding, contemporary interiors, and warm lighting. Each room is equipped with modern amenities, a work desk, and a cozy seating area by large bay windows for a perfect blend of relaxation and functionality.</p>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-secondary" data-dismiss="modal">Close</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
   <!-- jQuery, Popper, Bootstrap 4.2 JS -->
-  <script src="https://code.jquery.com/jquery-3.3.1.slim.min.js"></script>
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+  <script src="https://code.jquery.com/ui/1.12.1/jquery-ui.min.js"></script>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.14.6/umd/popper.min.js"></script>
   <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.2.1/js/bootstrap.min.js"></script>
 
